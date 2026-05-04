@@ -1,0 +1,1705 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TPT Plomberie et climatisation — Plombier — Talence</title>
+  <meta name="description" content="TPT Plomberie et climatisation à Talence : services de plomberie 24/7, avis clients vérifiés, artisan local certifié." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --primary: #005A87;
+      --secondary: #F5A623;
+      --background: #F6FAFD;
+      --text: #1A2B34;
+      --cta: #E53935;
+      --radius: 4px;
+      --font-heading: 'Montserrat', sans-serif;
+      --font-body: 'Open Sans', sans-serif;
+      --section-padding: 64px;
+      --white: #ffffff;
+      --shadow: 0 2px 16px rgba(0,90,135,0.10);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--font-body);
+      background: var(--background);
+      color: var(--text);
+      font-size: 16px;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4 { font-family: var(--font-heading); }
+
+    img { max-width: 100%; display: block; }
+
+    a { color: inherit; text-decoration: none; }
+
+    /* ===== NAVIGATION ===== */
+    #navbar {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 1000;
+      background: var(--white);
+      box-shadow: 0 2px 12px rgba(0,0,0,0.10);
+      height: 64px;
+      display: flex;
+      align-items: center;
+      padding: 0 20px;
+    }
+
+    .nav-inner {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .nav-logo {
+      font-family: var(--font-heading);
+      font-weight: 800;
+      font-size: 1.05rem;
+      color: var(--primary);
+      letter-spacing: -0.3px;
+      line-height: 1.2;
+    }
+
+    .nav-logo span { color: var(--secondary); }
+
+    .nav-links {
+      display: none;
+      list-style: none;
+      gap: 28px;
+      align-items: center;
+    }
+
+    .nav-links a {
+      font-family: var(--font-heading);
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--text);
+      transition: color 0.2s;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .nav-links a:hover { color: var(--primary); }
+
+    .nav-cta-btn {
+      background: var(--cta);
+      color: var(--white) !important;
+      padding: 8px 16px;
+      border-radius: var(--radius);
+      transition: opacity 0.2s !important;
+    }
+
+    .nav-cta-btn:hover { opacity: 0.88; }
+
+    .hamburger {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      background: none;
+      border: none;
+      padding: 4px;
+    }
+
+    .hamburger span {
+      display: block;
+      width: 26px;
+      height: 2.5px;
+      background: var(--primary);
+      border-radius: 2px;
+      transition: all 0.3s;
+    }
+
+    .hamburger.open span:nth-child(1) { transform: translateY(7.5px) rotate(45deg); }
+    .hamburger.open span:nth-child(2) { opacity: 0; }
+    .hamburger.open span:nth-child(3) { transform: translateY(-7.5px) rotate(-45deg); }
+
+    .mobile-menu {
+      display: none;
+      position: fixed;
+      top: 64px; left: 0; right: 0;
+      background: var(--white);
+      z-index: 999;
+      padding: 20px 24px 28px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+      flex-direction: column;
+      gap: 0;
+    }
+
+    .mobile-menu.open { display: flex; }
+
+    .mobile-menu a {
+      font-family: var(--font-heading);
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--text);
+      padding: 13px 0;
+      border-bottom: 1px solid #eef2f5;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .mobile-menu a:last-child { border-bottom: none; }
+    .mobile-menu a:hover { color: var(--primary); }
+
+    @media (min-width: 768px) {
+      .hamburger { display: none; }
+      .nav-links { display: flex; }
+    }
+
+    /* ===== HERO ===== */
+    #hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      padding-top: 64px;
+      background: linear-gradient(135deg, #003d5c 0%, #005A87 60%, #0077b6 100%);
+      position: relative;
+      overflow: hidden;
+    }
+
+    #hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    }
+
+    .hero-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 48px 20px;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 32px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero-text { flex: 1; }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(245,166,35,0.18);
+      border: 1px solid rgba(245,166,35,0.4);
+      color: var(--secondary);
+      font-family: var(--font-heading);
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 6px 14px;
+      border-radius: var(--radius);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 20px;
+    }
+
+    .hero-badge::before { content: '⚡'; }
+
+    #hero h1 {
+      font-size: clamp(1.6rem, 5vw, 3.8rem);
+      font-weight: 800;
+      color: var(--white);
+      line-height: 1.15;
+      margin-bottom: 18px;
+      letter-spacing: -0.5px;
+    }
+
+    #hero h1 em {
+      font-style: normal;
+      color: var(--secondary);
+    }
+
+    .hero-sub {
+      font-size: clamp(0.95rem, 2.5vw, 1.2rem);
+      color: rgba(255,255,255,0.88);
+      margin-bottom: 32px;
+      max-width: 520px;
+      line-height: 1.7;
+    }
+
+    .hero-btns {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      width: 100%;
+    }
+
+    .btn-primary {
+      background: var(--cta);
+      color: var(--white);
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 0.95rem;
+      padding: 15px 28px;
+      border-radius: var(--radius);
+      border: none;
+      cursor: pointer;
+      text-align: center;
+      display: block;
+      width: 100%;
+      transition: opacity 0.2s, transform 0.2s;
+      letter-spacing: 0.3px;
+    }
+
+    .btn-primary:hover { opacity: 0.9; transform: translateY(-1px); }
+
+    .btn-secondary {
+      background: transparent;
+      color: var(--white);
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 0.95rem;
+      padding: 14px 28px;
+      border-radius: var(--radius);
+      border: 2px solid rgba(255,255,255,0.6);
+      cursor: pointer;
+      text-align: center;
+      display: block;
+      width: 100%;
+      transition: all 0.2s;
+    }
+
+    .btn-secondary:hover { background: rgba(255,255,255,0.1); border-color: var(--white); }
+
+    .hero-trust {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-top: 24px;
+    }
+
+    .hero-trust-item {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      color: rgba(255,255,255,0.82);
+      font-size: 0.82rem;
+      font-family: var(--font-heading);
+      font-weight: 600;
+    }
+
+    .hero-trust-item::before {
+      content: '✓';
+      color: var(--secondary);
+      font-weight: 800;
+    }
+
+    .hero-visual {
+      display: none;
+    }
+
+    .hero-card {
+      background: rgba(255,255,255,0.12);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255,255,255,0.2);
+      border-radius: var(--radius);
+      padding: 28px;
+      color: var(--white);
+    }
+
+    .hero-card-title {
+      font-family: var(--font-heading);
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--secondary);
+      margin-bottom: 16px;
+    }
+
+    .hero-stat {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 10px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.12);
+    }
+
+    .hero-stat:last-child { border-bottom: none; }
+
+    .hero-stat-icon {
+      width: 36px;
+      height: 36px;
+      background: rgba(245,166,35,0.2);
+      border-radius: var(--radius);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1rem;
+      flex-shrink: 0;
+    }
+
+    .hero-stat-text { font-size: 0.88rem; line-height: 1.4; }
+    .hero-stat-text strong { display: block; font-family: var(--font-heading); font-weight: 700; }
+
+    @media (min-width: 768px) {
+      .hero-inner {
+        flex-direction: row;
+        align-items: center;
+        padding: 80px 24px;
+      }
+      .hero-btns { flex-direction: row; width: auto; }
+      .btn-primary, .btn-secondary { width: auto; }
+      .hero-visual { display: block; flex: 0 0 340px; }
+    }
+
+    @media (min-width: 1024px) {
+      .hero-visual { flex: 0 0 420px; }
+    }
+
+    /* ===== SECTION BASE ===== */
+    section {
+      padding: 48px 16px;
+    }
+
+    @media (min-width: 768px) {
+      section { padding: var(--section-padding) 24px; }
+    }
+
+    .section-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .section-label {
+      font-family: var(--font-heading);
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: var(--secondary);
+      margin-bottom: 10px;
+    }
+
+    .section-title {
+      font-family: var(--font-heading);
+      font-size: clamp(1.4rem, 3vw, 2.2rem);
+      font-weight: 800;
+      color: var(--primary);
+      margin-bottom: 16px;
+      line-height: 1.2;
+    }
+
+    .section-desc {
+      font-size: 1rem;
+      color: #4a6070;
+      max-width: 600px;
+      line-height: 1.7;
+      margin-bottom: 40px;
+    }
+
+    /* ===== SERVICES RAPIDES ===== */
+    #services-rapides { background: var(--white); }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    @media (min-width: 600px) {
+      .services-grid { grid-template-columns: 1fr 1fr; }
+    }
+
+    @media (min-width: 1024px) {
+      .services-grid { grid-template-columns: repeat(4, 1fr); }
+    }
+
+    .service-card {
+      background: var(--background);
+      border: 1px solid #e0eaf2;
+      border-radius: var(--radius);
+      padding: 28px 24px;
+      transition: box-shadow 0.2s, transform 0.2s;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .service-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0;
+      width: 4px;
+      height: 100%;
+      background: var(--primary);
+      border-radius: var(--radius) 0 0 var(--radius);
+    }
+
+    .service-card:hover {
+      box-shadow: var(--shadow);
+      transform: translateY(-3px);
+    }
+
+    .service-icon {
+      width: 48px;
+      height: 48px;
+      background: rgba(0,90,135,0.10);
+      border-radius: var(--radius);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.4rem;
+      margin-bottom: 16px;
+    }
+
+    .service-name {
+      font-family: var(--font-heading);
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 8px;
+    }
+
+    .service-desc {
+      font-size: 0.88rem;
+      color: #4a6070;
+      line-height: 1.6;
+    }
+
+    /* ===== ZONE INTERVENTION ===== */
+    #zone-intervention { background: var(--background); }
+
+    .zone-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 40px;
+      align-items: start;
+    }
+
+    @media (min-width: 768px) {
+      .zone-grid { grid-template-columns: 1fr 1fr; }
+    }
+
+    .zone-map {
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      height: 320px;
+    }
+
+    .zone-map iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+
+    .zone-info { display: flex; flex-direction: column; gap: 20px; }
+
+    .zone-hours-table { width: 100%; border-collapse: collapse; }
+
+    .zone-hours-table tr { border-bottom: 1px solid #e0eaf2; }
+    .zone-hours-table tr:last-child { border-bottom: none; }
+
+    .zone-hours-table td {
+      padding: 10px 0;
+      font-size: 0.9rem;
+    }
+
+    .zone-hours-table td:first-child {
+      font-family: var(--font-heading);
+      font-weight: 600;
+      color: var(--primary);
+      text-transform: capitalize;
+      width: 50%;
+    }
+
+    .zone-hours-table td:last-child { color: #2e7d32; font-weight: 600; }
+
+    .zone-contact-card {
+      background: var(--primary);
+      color: var(--white);
+      border-radius: var(--radius);
+      padding: 24px;
+    }
+
+    .zone-contact-card h4 {
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--secondary);
+      margin-bottom: 12px;
+    }
+
+    .zone-phone {
+      font-family: var(--font-heading);
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--white);
+      display: block;
+      margin-bottom: 6px;
+    }
+
+    .zone-address { font-size: 0.9rem; color: rgba(255,255,255,0.8); }
+
+    /* ===== AVIS CLIENTS ===== */
+    #avis-clients { background: var(--white); }
+
+    .reviews-header {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin-bottom: 40px;
+    }
+
+    @media (min-width: 768px) {
+      .reviews-header { flex-direction: row; align-items: flex-end; justify-content: space-between; }
+    }
+
+    .rating-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--background);
+      border: 1px solid #e0eaf2;
+      border-radius: var(--radius);
+      padding: 12px 20px;
+    }
+
+    .rating-stars { color: var(--secondary); font-size: 1.1rem; letter-spacing: 2px; }
+
+    .rating-num {
+      font-family: var(--font-heading);
+      font-size: 1.4rem;
+      font-weight: 800;
+      color: var(--primary);
+    }
+
+    .rating-count { font-size: 0.82rem; color: #4a6070; }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    @media (min-width: 768px) {
+      .reviews-grid { grid-template-columns: repeat(3, 1fr); }
+    }
+
+    .review-card {
+      background: var(--background);
+      border: 1px solid #e0eaf2;
+      border-radius: var(--radius);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      transition: box-shadow 0.2s;
+    }
+
+    .review-card:hover { box-shadow: var(--shadow); }
+
+    .review-stars { color: var(--secondary); font-size: 1rem; letter-spacing: 2px; }
+
+    .review-text {
+      font-size: 0.9rem;
+      color: var(--text);
+      line-height: 1.7;
+      flex: 1;
+      font-style: italic;
+    }
+
+    .review-author {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .review-avatar {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: var(--primary);
+      color: var(--white);
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 0.9rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .review-name {
+      font-family: var(--font-heading);
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .review-verified { font-size: 0.75rem; color: #2e7d32; }
+
+    /* ===== DEVIS GRATUIT ===== */
+    #devis-gratuit {
+      background: linear-gradient(135deg, var(--primary) 0%, #003d5c 100%);
+      color: var(--white);
+    }
+
+    .devis-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 32px;
+      align-items: center;
+      text-align: center;
+    }
+
+    @media (min-width: 768px) {
+      .devis-inner {
+        flex-direction: row;
+        text-align: left;
+        justify-content: space-between;
+        align-items: center;
+      }
+    }
+
+    .devis-text h2 {
+      font-size: clamp(1.4rem, 3vw, 2rem);
+      font-weight: 800;
+      color: var(--white);
+      margin-bottom: 12px;
+    }
+
+    .devis-text p {
+      color: rgba(255,255,255,0.82);
+      font-size: 1rem;
+      max-width: 480px;
+    }
+
+    .devis-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      flex-shrink: 0;
+      width: 100%;
+    }
+
+    @media (min-width: 768px) {
+      .devis-actions { width: auto; }
+    }
+
+    .btn-cta {
+      background: var(--cta);
+      color: var(--white);
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 1rem;
+      padding: 16px 32px;
+      border-radius: var(--radius);
+      border: none;
+      cursor: pointer;
+      display: block;
+      width: 100%;
+      text-align: center;
+      transition: opacity 0.2s, transform 0.2s;
+    }
+
+    .btn-cta:hover { opacity: 0.9; transform: translateY(-1px); }
+
+    .btn-outline-white {
+      background: transparent;
+      color: var(--white);
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 0.95rem;
+      padding: 14px 32px;
+      border-radius: var(--radius);
+      border: 2px solid rgba(255,255,255,0.5);
+      cursor: pointer;
+      display: block;
+      width: 100%;
+      text-align: center;
+      transition: all 0.2s;
+    }
+
+    .btn-outline-white:hover { background: rgba(255,255,255,0.1); border-color: var(--white); }
+
+    @media (min-width: 768px) {
+      .btn-cta, .btn-outline-white { width: auto; }
+    }
+
+    /* ===== CONTACT EXPRESS ===== */
+    #contact-express { background: var(--background); }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 40px;
+    }
+
+    @media (min-width: 768px) {
+      .contact-grid { grid-template-columns: 1fr 1fr; }
+    }
+
+    .contact-info { display: flex; flex-direction: column; gap: 20px; }
+
+    .contact-info-item {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+    }
+
+    .contact-info-icon {
+      width: 44px;
+      height: 44px;
+      background: rgba(0,90,135,0.10);
+      border-radius: var(--radius);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+      flex-shrink: 0;
+    }
+
+    .contact-info-text h4 {
+      font-family: var(--font-heading);
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 4px;
+    }
+
+    .contact-info-text p, .contact-info-text a {
+      font-size: 0.9rem;
+      color: #4a6070;
+    }
+
+    .contact-info-text a:hover { color: var(--primary); }
+
+    .contact-form-card {
+      background: var(--white);
+      border: 1px solid #e0eaf2;
+      border-radius: var(--radius);
+      padding: 32px 24px;
+      box-shadow: var(--shadow);
+    }
+
+    .form-group { margin-bottom: 18px; }
+
+    .form-group label {
+      display: block;
+      font-family: var(--font-heading);
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 6px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .form-group input,
+    .form-group textarea,
+    .form-group select {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1.5px solid #d0dde8;
+      border-radius: var(--radius);
+      font-family: var(--font-body);
+      font-size: 0.95rem;
+      color: var(--text);
+      background: var(--background);
+      transition: border-color 0.2s;
+      outline: none;
+    }
+
+    .form-group input:focus,
+    .form-group textarea:focus,
+    .form-group select:focus {
+      border-color: var(--primary);
+    }
+
+    .form-group textarea { resize: vertical; min-height: 110px; }
+
+    .form-submit {
+      background: var(--cta);
+      color: var(--white);
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 1rem;
+      padding: 14px;
+      border-radius: var(--radius);
+      border: none;
+      cursor: pointer;
+      width: 100%;
+      transition: opacity 0.2s;
+    }
+
+    .form-submit:hover { opacity: 0.9; }
+
+    /* ===== FAQ ===== */
+    #faq { background: var(--white); }
+
+    .faq-list { display: flex; flex-direction: column; gap: 12px; max-width: 800px; }
+
+    .faq-item {
+      border: 1px solid #e0eaf2;
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+
+    .faq-question {
+      width: 100%;
+      background: none;
+      border: none;
+      padding: 18px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+      font-family: var(--font-heading);
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--primary);
+      text-align: left;
+      gap: 12px;
+      transition: background 0.2s;
+    }
+
+    .faq-question:hover { background: var(--background); }
+
+    .faq-icon {
+      font-size: 1.2rem;
+      color: var(--secondary);
+      flex-shrink: 0;
+      transition: transform 0.3s;
+      font-style: normal;
+    }
+
+    .faq-item.open .faq-icon { transform: rotate(45deg); }
+
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.35s ease, padding 0.2s;
+      padding: 0 20px;
+    }
+
+    .faq-item.open .faq-answer {
+      max-height: 300px;
+      padding: 0 20px 18px;
+    }
+
+    .faq-answer p {
+      font-size: 0.9rem;
+      color: #4a6070;
+      line-height: 1.7;
+    }
+
+    /* ===== TRUST SIGNALS ===== */
+    .trust-bar {
+      background: var(--primary);
+      padding: 20px 16px;
+    }
+
+    .trust-bar-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      justify-content: center;
+    }
+
+    .trust-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--white);
+      font-family: var(--font-heading);
+      font-size: 0.82rem;
+      font-weight: 600;
+    }
+
+    .trust-item-icon {
+      font-size: 1.1rem;
+      color: var(--secondary);
+    }
+
+    /* ===== FOOTER ===== */
+    footer {
+      background: #0d1f2d;
+      color: rgba(255,255,255,0.8);
+      padding: 48px 16px 24px;
+    }
+
+    .footer-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 32px;
+      margin-bottom: 40px;
+    }
+
+    @media (min-width: 768px) {
+      .footer-grid { grid-template-columns: 2fr 1fr 1fr; }
+    }
+
+    .footer-brand h3 {
+      font-family: var(--font-heading);
+      font-size: 1.1rem;
+      font-weight: 800;
+      color: var(--white);
+      margin-bottom: 10px;
+    }
+
+    .footer-brand h3 span { color: var(--secondary); }
+
+    .footer-brand p {
+      font-size: 0.88rem;
+      line-height: 1.7;
+      margin-bottom: 16px;
+    }
+
+    .footer-rating {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255,255,255,0.08);
+      border-radius: var(--radius);
+      padding: 8px 14px;
+    }
+
+    .footer-rating .stars { color: var(--secondary); font-size: 0.9rem; }
+    .footer-rating .num { font-family: var(--font-heading); font-weight: 700; color: var(--white); font-size: 0.95rem; }
+    .footer-rating .count { font-size: 0.78rem; color: rgba(255,255,255,0.6); }
+
+    .footer-col h4 {
+      font-family: var(--font-heading);
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--secondary);
+      margin-bottom: 14px;
+    }
+
+    .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+
+    .footer-col ul li a {
+      font-size: 0.88rem;
+      color: rgba(255,255,255,0.7);
+      transition: color 0.2s;
+    }
+
+    .footer-col ul li a:hover { color: var(--white); }
+
+    .footer-col p {
+      font-size: 0.88rem;
+      line-height: 1.7;
+      color: rgba(255,255,255,0.7);
+    }
+
+    .footer-col a {
+      color: var(--secondary);
+      font-size: 0.88rem;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,0.1);
+      padding-top: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      align-items: center;
+      text-align: center;
+    }
+
+    @media (min-width: 768px) {
+      .footer-bottom { flex-direction: row; justify-content: space-between; text-align: left; }
+    }
+
+    .footer-bottom p { font-size: 0.8rem; color: rgba(255,255,255,0.5); }
+
+    /* ===== ANIMATIONS ===== */
+    .fade-in {
+      opacity: 0;
+      transition: opacity 0.6s ease;
+    }
+
+    .fade-in.visible { opacity: 1; }
+
+    /* ===== MODAL ===== */
+    #purchase-modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.72);
+      z-index: 9999;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    #purchase-modal.show { display: flex; }
+
+    .modal-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 32px;
+      width: 90%;
+      max-width: 420px;
+      position: relative;
+      animation: fadeInModal 0.2s ease;
+    }
+
+    @keyframes fadeInModal {
+      from { opacity: 0; transform: scale(0.95); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 12px;
+      right: 16px;
+      background: none;
+      border: none;
+      font-size: 1.4rem;
+      color: #888;
+      cursor: pointer;
+      line-height: 1;
+      padding: 4px;
+    }
+
+    .modal-close:hover { color: var(--text); }
+
+    .modal-title {
+      font-family: var(--font-heading);
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 14px;
+      padding-right: 24px;
+    }
+
+    .modal-body {
+      font-family: var(--font-body);
+      font-size: 0.95rem;
+      color: var(--text);
+      line-height: 1.6;
+      margin-bottom: 24px;
+    }
+
+    .modal-cta {
+      display: block;
+      width: 100%;
+      background: var(--cta);
+      color: var(--white);
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 1rem;
+      padding: 14px;
+      border-radius: var(--radius);
+      border: none;
+      cursor: pointer;
+      text-align: center;
+      transition: opacity 0.2s;
+    }
+
+    .modal-cta:hover { opacity: 0.9; }
+
+    /* ===== SCROLL TO TOP ===== */
+    #scroll-top {
+      position: fixed;
+      bottom: 24px;
+      right: 20px;
+      width: 44px;
+      height: 44px;
+      background: var(--primary);
+      color: var(--white);
+      border: none;
+      border-radius: var(--radius);
+      cursor: pointer;
+      font-size: 1.2rem;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 500;
+      box-shadow: 0 4px 12px rgba(0,90,135,0.3);
+      transition: opacity 0.2s;
+    }
+
+    #scroll-top.show { display: flex; }
+    #scroll-top:hover { opacity: 0.85; }
+
+    /* ===== PHONE FLOAT ===== */
+    .phone-float {
+      position: fixed;
+      bottom: 80px;
+      right: 20px;
+      z-index: 500;
+    }
+
+    .phone-float a {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--cta);
+      color: var(--white);
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 0.85rem;
+      padding: 10px 16px;
+      border-radius: var(--radius);
+      box-shadow: 0 4px 16px rgba(229,57,53,0.4);
+      transition: opacity 0.2s;
+    }
+
+    .phone-float a:hover { opacity: 0.9; }
+
+    @media (min-width: 768px) {
+      .phone-float { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav id="navbar" role="navigation" aria-label="Navigation principale">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">TPT <span>Plomberie</span></a>
+      <ul class="nav-links" role="list">
+        <li><a href="#services-rapides">Services</a></li>
+        <li><a href="#zone-intervention">Horaires</a></li>
+        <li><a href="#avis-clients">Avis</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="tel:+33787573424" class="nav-cta-btn">📞 Appeler</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobile-menu" role="menu">
+    <a href="#services-rapides" role="menuitem">Services</a>
+    <a href="#zone-intervention" role="menuitem">Horaires & Localisation</a>
+    <a href="#avis-clients" role="menuitem">Avis clients</a>
+    <a href="#devis-gratuit" role="menuitem">Devis gratuit</a>
+    <a href="#contact-express" role="menuitem">Contact</a>
+    <a href="#faq" role="menuitem">FAQ</a>
+    <a href="tel:+33787573424" role="menuitem" style="color:var(--cta);">📞 +33 7 87 57 34 24</a>
+  </div>
+
+  <!-- HERO -->
+  <section id="hero" aria-label="Accueil">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <div class="hero-badge">Disponible 24h/24 — 7j/7</div>
+        <h1>Plomberie d'urgence<br />à <em>Talence</em></h1>
+        <p class="hero-sub">Intervention rapide 24/7 pour tous vos besoins en plomberie.</p>
+        <div class="hero-btns">
+          <a href="tel:+33787573424" class="btn-primary">📞 Demander une intervention</a>
+          <a href="#contact-express" class="btn-secondary">Obtenir un devis gratuit</a>
+        </div>
+        <div class="hero-trust">
+          <span class="hero-trust-item">Artisan certifié</span>
+          <span class="hero-trust-item">Devis gratuit</span>
+          <span class="hero-trust-item">82 avis 5 étoiles</span>
+          <span class="hero-trust-item">LGBTQ+ friendly</span>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-card">
+          <div class="hero-card-title">Pourquoi nous choisir ?</div>
+          <div class="hero-stat">
+            <div class="hero-stat-icon">⚡</div>
+            <div class="hero-stat-text"><strong>Intervention rapide</strong>Disponible 24h/24, 7j/7</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-icon">⭐</div>
+            <div class="hero-stat-text"><strong>5/5 — 82 avis</strong>Clients satisfaits à Talence</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-icon">🔧</div>
+            <div class="hero-stat-text"><strong>Artisan local certifié</strong>Plomberie & climatisation</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-icon">💳</div>
+            <div class="hero-stat-text"><strong>Paiement flexible</strong>CB, NFC, mobile acceptés</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST BAR -->
+  <div class="trust-bar" aria-label="Garanties">
+    <div class="trust-bar-inner">
+      <div class="trust-item"><span class="trust-item-icon">🏆</span>Artisan local certifié</div>
+      <div class="trust-item"><span class="trust-item-icon">🕐</span>Disponible 24h/24, 7j/7</div>
+      <div class="trust-item"><span class="trust-item-icon">💬</span>82 avis vérifiés</div>
+      <div class="trust-item"><span class="trust-item-icon">♿</span>Accès PMR</div>
+      <div class="trust-item"><span class="trust-item-icon">🏳️‍🌈</span>LGBTQ+ friendly</div>
+      <div class="trust-item"><span class="trust-item-icon">💳</span>CB & NFC acceptés</div>
+    </div>
+  </div>
+
+  <!-- SERVICES RAPIDES -->
+  <section id="services-rapides" aria-label="Nos services">
+    <div class="section-inner">
+      <div class="section-label">Ce que nous faisons</div>
+      <h2 class="section-title">Nos Services</h2>
+      <p class="section-desc">Des interventions professionnelles pour tous vos besoins en plomberie et climatisation à Talence et ses environs.</p>
+      <div class="services-grid">
+        <div class="service-card fade-in">
+          <div class="service-icon">🚨</div>
+          <div class="service-name">Dépannage d'urgence</div>
+          <p class="service-desc">Intervention rapide pour tous vos problèmes de plomberie.</p>
+        </div>
+        <div class="service-card fade-in">
+          <div class="service-icon">🚿</div>
+          <div class="service-name">Installation sanitaire</div>
+          <p class="service-desc">Installation professionnelle de vos équipements sanitaires.</p>
+        </div>
+        <div class="service-card fade-in">
+          <div class="service-icon">💧</div>
+          <div class="service-name">Réparation de fuites</div>
+          <p class="service-desc">Réparation efficace et durable de vos fuites.</p>
+        </div>
+        <div class="service-card fade-in">
+          <div class="service-icon">🔥</div>
+          <div class="service-name">Entretien de chaudières</div>
+          <p class="service-desc">Service d'entretien complet pour vos chaudières.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ZONE INTERVENTION -->
+  <section id="zone-intervention" aria-label="Horaires et localisation">
+    <div class="section-inner">
+      <div class="section-label">Où nous trouver</div>
+      <h2 class="section-title">Nos horaires et coordonnées</h2>
+      <div class="zone-grid">
+        <div class="zone-info fade-in">
+          <div class="zone-contact-card">
+            <h4>Contactez-nous</h4>
+            <a href="tel:+33787573424" class="zone-phone">+33 7 87 57 34 24</a>
+            <p class="zone-address">📍 33400 Talence, France</p>
+          </div>
+          <table class="zone-hours-table" aria-label="Horaires d'ouverture">
+            <tbody>
+              <tr><td>Lundi</td><td>Ouvert 24h/24</td></tr>
+              <tr><td>Mardi</td><td>Ouvert 24h/24</td></tr>
+              <tr><td>Mercredi</td><td>Ouvert 24h/24</td></tr>
+              <tr><td>Jeudi</td><td>Ouvert 24h/24</td></tr>
+              <tr><td>Vendredi</td><td>Ouvert 24h/24</td></tr>
+              <tr><td>Samedi</td><td>Ouvert 24h/24</td></tr>
+              <tr><td>Dimanche</td><td>Ouvert 24h/24</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="zone-map fade-in">
+          <iframe
+            src="https://maps.google.com/maps?q=44.806833999999995,-0.5917104&z=16&output=embed"
+            title="TPT Plomberie et climatisation — Talence"
+            loading="lazy"
+            allowfullscreen
+            aria-label="Carte Google Maps — Talence">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AVIS CLIENTS -->
+  <section id="avis-clients" aria-label="Avis clients">
+    <div class="section-inner">
+      <div class="reviews-header">
+        <div>
+          <div class="section-label">Ce que disent nos clients</div>
+          <h2 class="section-title">Avis de nos clients</h2>
+        </div>
+        <div class="rating-badge" aria-label="Note globale : 5 sur 5, 82 avis">
+          <span class="rating-stars">★★★★★</span>
+          <span class="rating-num">5</span>
+          <span class="rating-count">82 avis Google</span>
+        </div>
+      </div>
+      <div class="reviews-grid">
+        <div class="review-card fade-in">
+          <div class="review-stars" aria-label="5 étoiles">★★★★★</div>
+          <p class="review-text">« Je recommande à 1000% TPT Plomberie : ma propriétaire a fait appel à elle pour le changement d'une chaudière, la nouvelle a été déplacée donc pas simple comme intervention. Il a fait... »</p>
+          <div class="review-author">
+            <div class="review-avatar" aria-hidden="true">F</div>
+            <div>
+              <div class="review-name">Flor nery cr</div>
+              <div class="review-verified">✓ Avis vérifié Google</div>
+            </div>
+          </div>
+        </div>
+        <div class="review-card fade-in">
+          <div class="review-stars" aria-label="5 étoiles">★★★★★</div>
+          <p class="review-text">« Artisan très professionnel et très sympathique. J'ai fait appel à plusieurs reprises à ses services et tout récemment pour l'installation d'une pompe à chaleur. Travail très soigné et... »</p>
+          <div class="review-author">
+            <div class="review-avatar" aria-hidden="true">M</div>
+            <div>
+              <div class="review-name">Maryse Bruno</div>
+              <div class="review-verified">✓ Avis vérifié Google</div>
+            </div>
+          </div>
+        </div>
+        <div class="review-card fade-in">
+          <div class="review-stars" aria-label="5 étoiles">★★★★★</div>
+          <p class="review-text">« Un grand merci à Habib de chez TPT Plomberie ! Suite à une casse de mon chauffe-eau, il est intervenu très rapidement. Le rapport qualité-prix est imbattable et le service est au top. Vous... »</p>
+          <div class="review-author">
+            <div class="review-avatar" aria-hidden="true">M</div>
+            <div>
+              <div class="review-name">Mylène MONNIER</div>
+              <div class="review-verified">✓ Avis vérifié Google</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div style="text-align:center;margin-top:32px;">
+        <a href="https://www.google.com/maps/place/?q=place_id:ChIJU0MW_UsnVQ0RoytC09pMk7Y" target="_blank" rel="noopener noreferrer" style="font-family:var(--font-heading);font-size:0.88rem;font-weight:700;color:var(--primary);text-decoration:underline;">Voir tous les avis sur Google →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEVIS GRATUIT -->
+  <section id="devis-gratuit" aria-label="Devis gratuit">
+    <div class="devis-inner">
+      <div class="devis-text fade-in">
+        <h2>Obtenez votre devis gratuit</h2>
+        <p>Contactez-nous dès maintenant pour une estimation rapide et sans engagement. Nous intervenons à Talence et dans toute la région bordelaise.</p>
+      </div>
+      <div class="devis-actions fade-in">
+        <a href="tel:+33787573424" class="btn-cta">📞 Appeler maintenant</a>
+        <a href="#contact-express" class="btn-outline-white">Formulaire de contact</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT EXPRESS -->
+  <section id="contact-express" aria-label="Contact">
+    <div class="section-inner">
+      <div class="section-label">Parlons-nous</div>
+      <h2 class="section-title">Contactez-nous</h2>
+      <p class="section-desc">Pour toute demande, appelez-nous ou utilisez notre formulaire de contact.</p>
+      <div class="contact-grid">
+        <div class="contact-info fade-in">
+          <div class="contact-info-item">
+            <div class="contact-info-icon">📞</div>
+            <div class="contact-info-text">
+              <h4>Téléphone</h4>
+              <a href="tel:+33787573424">+33 7 87 57 34 24</a>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-info-icon">📍</div>
+            <div class="contact-info-text">
+              <h4>Adresse</h4>
+              <p>33400 Talence, France</p>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-info-icon">🕐</div>
+            <div class="contact-info-text">
+              <h4>Disponibilité</h4>
+              <p>Ouvert 24h/24, 7j/7 — urgences incluses</p>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-info-icon">🗺️</div>
+            <div class="contact-info-text">
+              <h4>Itinéraire</h4>
+              <a href="https://www.google.com/maps/place/?q=place_id:ChIJU0MW_UsnVQ0RoytC09pMk7Y" target="_blank" rel="noopener noreferrer">Voir sur Google Maps →</a>
+            </div>
+          </div>
+        </div>
+        <div class="contact-form-card fade-in">
+          <form id="contact-form" action="#" novalidate>
+            <div class="form-group">
+              <label for="contact-name">Votre nom</label>
+              <input type="text" id="contact-name" name="name" placeholder="Jean Dupont" required />
+            </div>
+            <div class="form-group">
+              <label for="contact-email">Adresse e-mail</label>
+              <input type="email" id="contact-email" name="email" placeholder="jean@exemple.fr" required />
+            </div>
+            <div class="form-group">
+              <label for="contact-phone">Téléphone</label>
+              <input type="tel" id="contact-phone" name="phone" placeholder="+33 6 00 00 00 00" />
+            </div>
+            <div class="form-group">
+              <label for="contact-message">Votre message</label>
+              <textarea id="contact-message" name="message" placeholder="Décrivez votre problème ou votre demande..." required></textarea>
+            </div>
+            <button type="submit" class="form-submit">Envoyer ma demande</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-label="Questions fréquentes">
+    <div class="section-inner">
+      <div class="section-label">Questions fréquentes</div>
+      <h2 class="section-title">FAQ</h2>
+      <p class="section-desc">Retrouvez les réponses aux questions les plus posées par nos clients.</p>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            Intervenez-vous en urgence la nuit et le week-end ?
+            <i class="faq-icon" aria-hidden="true">+</i>
+          </button>
+          <div class="faq-answer" role="region">
+            <p>Oui, TPT Plomberie et climatisation est disponible 24h/24 et 7j/7, y compris les nuits, week-ends et jours fériés. Nous comprenons que les urgences de plomberie ne préviennent pas.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            Quelles zones géographiques couvrez-vous ?
+            <i class="faq-icon" aria-hidden="true">+</i>
+          </button>
+          <div class="faq-answer" role="region">
+            <p>Nous intervenons principalement à Talence et dans toute la région bordelaise. N'hésitez pas à nous contacter pour vérifier si votre adresse est couverte.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            Quels modes de paiement acceptez-vous ?
+            <i class="faq-icon" aria-hidden="true">+</i>
+          </button>
+          <div class="faq-answer" role="region">
+            <p>Nous acceptons les paiements par cartes de crédit et les paiements mobiles NFC pour votre commodité.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            Le devis est-il vraiment gratuit ?
+            <i class="faq-icon" aria-hidden="true">+</i>
+          </button>
+          <div class="faq-answer" role="region">
+            <p>Oui, nous proposons des devis gratuits et sans engagement. Contactez-nous par téléphone ou via notre formulaire pour obtenir une estimation rapide.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            Êtes-vous un artisan certifié ?
+            <i class="faq-icon" aria-hidden="true">+</i>
+          </button>
+          <div class="faq-answer" role="region">
+            <p>Oui, TPT Plomberie et climatisation est un artisan local certifié. Nous nous engageons à fournir un service de haute qualité, avec un rapport qualité-prix imbattable comme en témoignent nos 82 avis 5 étoiles.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            Votre établissement est-il accessible aux personnes à mobilité réduite ?
+            <i class="faq-icon" aria-hidden="true">+</i>
+          </button>
+          <div class="faq-answer" role="region">
+            <p>Oui, nous disposons d'un parking accessible en fauteuil roulant. Notre entreprise est également LGBTQ+ friendly et constitue un lieu sûr pour les personnes transgenres.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>TPT <span>Plomberie</span> et climatisation</h3>
+          <p>Votre partenaire de confiance pour tous vos besoins en plomberie à Talence et ses environs. Artisan local certifié, disponible 24h/24.</p>
+          <div class="footer-rating" aria-label="Note : 5 sur 5, 82 avis">
+            <span class="stars">★★★★★</span>
+            <span class="num">5/5</span>
+            <span class="count">— 82 avis Google</span>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#services-rapides">Dépannage d'urgence</a></li>
+            <li><a href="#services-rapides">Installation sanitaire</a></li>
+            <li><a href="#services-rapides">Réparation de fuites</a></li>
+            <li><a href="#services-rapides">Entretien de chaudières</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <p>📍 33400 Talence, France</p>
+          <br />
+          <a href="tel:+33787573424">📞 +33 7 87 57 34 24</a>
+          <br /><br />
+          <a href="https://www.google.com/maps/place/?q=place_id:ChIJU0MW_UsnVQ0RoytC09pMk7Y" target="_blank" rel="noopener noreferrer">Voir sur Google Maps →</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2024 TPT Plomberie et climatisation — Tous droits réservés</p>
+        <p>33400 Talence, France — <a href="tel:+33787573424" style="color:var(--secondary);">+33 7 87 57 34 24</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- SCROLL TO TOP -->
+  <button id="scroll-top" aria-label="Retour en haut">↑</button>
+
+  <!-- PHONE FLOAT (mobile) -->
+  <div class="phone-float">
+    <a href="tel:+33787573424" aria-label="Appeler TPT Plomberie">📞 Appeler</a>
+  </div>
+
+  <!-- MODAL -->
+  <div id="purchase-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <button class="modal-close" id="modal-close" aria-label="Fermer">×</button>
+      <div class="modal-title" id="modal-title">Formulaire de contact</div>
+      <div class="modal-body">
+        <p>Merci pour votre message ! 🎉</p>
+        <br />
+        <p>Ce formulaire de contact est activé après l'achat de votre site web. Pour activer cette fonctionnalité et recevoir les demandes de vos clients directement par e-mail, veuillez procéder à l'activation de votre site.</p>
+        <br />
+        <p>En attendant, vous pouvez nous contacter directement par téléphone au <strong>+33 7 87 57 34 24</strong>.</p>
+      </div>
+      <a href="mailto:team@kamkod.com?subject=Website%20TPT%20Plomberie%20et%20climatisation%20%E2%80%94%20ChIJU0MW_UsnVQ0RoytC09pMk7Y" class="modal-cta">Activer mon site web</a>
+    </div>
+  </div>
+
+  <script>
+    // ===== HAMBURGER MENU =====
+    const hamburger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    hamburger.addEventListener('click', function () {
+      const isOpen = mobileMenu.classList.toggle('open');
+      hamburger.classList.toggle('open', isOpen);
+      hamburger.setAttribute('aria-expanded', isOpen);
+    });
+
+    mobileMenu.querySelectorAll('a').forEach(function (link) {
+      link.addEventListener('click', function () {
+        mobileMenu.classList.remove('open');
+        hamburger.classList.remove('open');
+        hamburger.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    // ===== SCROLL TO TOP =====
+    const scrollTopBtn = document.getElementById('scroll-top');
+
+    window.addEventListener('scroll', function () {
+      if (window.scrollY > 400) {
+        scrollTopBtn.classList.add('show');
+      } else {
+        scrollTopBtn.classList.remove('show');
+      }
+    });
+
+    scrollTopBtn.addEventListener('click', function () {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    // ===== FADE IN ON SCROLL =====
+    const fadeEls = document.querySelectorAll('.fade-in');
+
+    const observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+
+    fadeEls.forEach(function (el) {
+      observer.observe(el);
+    });
+
+    // ===== FAQ ACCORDION =====
+    const faqItems = document.querySelectorAll('.faq-item');
+
+    faqItems.forEach(function (item) {
+      const btn = item.querySelector('.faq-question');
+      btn.addEventListener('click', function () {
+        const isOpen = item.classList.contains('open');
+        faqItems.forEach(function (i) {
+          i.classList.remove('open');
+          i.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+        });
+        if (!isOpen) {
+          item.classList.add('open');
+          btn.setAttribute('aria-expanded', 'true');
+        }
+      });
+    });
+
+    // ===== MODAL =====
+    const modal = document.getElementById('purchase-modal');
+    const modalClose = document.getElementById('modal-close');
+    const contactForm = document.getElementById('contact-form');
+
+    contactForm.addEventListener('submit', function (e) {
+      e.preventDefault();
+      modal.classList.add('show');
+      document.body.style.overflow = 'hidden';
+    });
+
+    modalClose.addEventListener('click', function () {
+      modal.classList.remove('show');
+      document.body.style.overflow = '';
+    });
+
+    modal.addEventListener('click', function (e) {
+      if (e.target === modal) {
+        modal.classList.remove('show');
+        document.body.style.overflow = '';
+      }
+    });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && modal.classList.contains('show')) {
+        modal.classList.remove('show');
+        document.body.style.overflow = '';
+      }
+    });
+
+    // ===== ACTIVE NAV LINK =====
+    const sections = document.querySelectorAll('section[id]');
+    const navLinks = document.querySelectorAll('.nav-links a');
+
+    window.addEventListener('scroll', function () {
+      let current = '';
+      sections.forEach(function (section) {
+        const sectionTop = section.offsetTop - 80;
+        if (window.scrollY >= sectionTop) {
+          current = section.getAttribute('id');
+        }
+      });
+      navLinks.forEach(function (link) {
+        link.style.color = '';
+        if (link.getAttribute('href') === '#' + current) {
+          link.style.color = 'var(--primary)';
+        }
+      });
+    });
+  </script>
+</body>
+</html>
